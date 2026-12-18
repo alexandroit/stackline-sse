@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/sse/)** | **[npm](https://www.npmjs.com/package/@stackline/sse)** | **[Issues](https://github.com/alexandroit/stackline-sse/issues)** | **[Repository](https://github.com/alexandroit/stackline-sse)**
 
-**Current package version:** `1.0.5`
+**Current package version:** `1.0.6`
 
 ---
+
+## What's new in 1.0.6
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `cross-spawn` 7.1.2 (CVE-2026-137197, CVE-2026-137198), `glob` 14.0.9 (CVE-2026-137196), `minimatch` 11.0.18 (CVE-2026-140006, CVE-2026-140008).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 7).
 
 ## Why this package?
 
@@ -41,7 +49,7 @@ consistent contract:
 
 | Item | Value |
 | --- | --- |
-| Package | `@stackline/sse@1.0.5` |
+| Package | `@stackline/sse@1.0.6` |
 | Node.js runtime | `>=14.17.0` |
 | CommonJS / primary entry | `./dist/index.cjs` |
 | ES module entry | `./dist/index.js` |
